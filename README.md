@@ -35,4 +35,4 @@ PSA‑driven programmable matter represents a leap beyond traditional manufactur
 Status
 Core PSA principles have been formulated. This brief marks an early public statement of the concept and its potential to ensure intellectual priority while safeguarding key methods.
 
-(C) Christopher Ray Hodge & Symmetry Earth Labs. – All rights reserved. This document serves as a time‑stamped concept disclosure for future reference – October 3, 2025.
+ Christopher Ray Hodge & Symmetry Earth Labs. – All rights reserved. This document serves as a time‑stamped concept disclosure for future reference – October 3, 2025.
